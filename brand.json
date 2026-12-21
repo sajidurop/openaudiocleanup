@@ -1,0 +1,12 @@
+{
+  "name": "OpenAudioCleanup",
+  "slug": "openaudiocleanup",
+  "tagline": "ffmpeg commands to fix noise, echo, low volume and hum, with LUFS targets.",
+  "creator": "Sajidur",
+  "website": "https://alltoolfree.site",
+  "ebook": "https://earnwithskill.alltoolfree.site/product/claude-video-editing",
+  "related_page": "https://earnwithskill.alltoolfree.site/product/claude-video-editing",
+  "primary": "#0d9488",
+  "accent": "#ccfbf1",
+  "initials": "OA"
+}
